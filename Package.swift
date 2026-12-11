@@ -3,8 +3,11 @@ import Foundation
 import PackageDescription
 
 // NeetCode submissions all declare `class Solution`, so each file is built as its own
-// module. Targets are discovered from disk (<topic>/<problem>/submission-N.swift), so
-// this manifest doesn't need editing as new submissions sync in.
+// module, named <folder>_<file>. Targets are discovered from disk as <topic>/<folder>/<file>.swift.
+//
+// SwiftPM caches this manifest's result. If a new file gives "no such module", make any edit
+// here (bumping the number below is enough) and save to force a rescan.
+// Rescan: 1
 
 let fileManager = FileManager.default
 let root = Context.packageDirectory
