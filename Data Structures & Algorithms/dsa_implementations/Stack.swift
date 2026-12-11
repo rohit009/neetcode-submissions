@@ -6,6 +6,10 @@
 //
 
 /// `Stack` data structure implementation.
+///
+/// Stacks are a dynamic data structure that operate on a LIFO (Last In First Out) manner. The last
+/// element added to the stack is the first element that comes out. The stack supports three
+/// operations - `push`, `pop`, `peek`.
 class Stack<ElementType> {
     // Internal storage with dynamic arrays.
     private var array = [ElementType]()
